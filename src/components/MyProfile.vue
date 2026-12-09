@@ -30,38 +30,64 @@ export default {
                 <h2 class="container-description-header">About Me</h2>
                 <div class="text-wrapper">
                     <p class="container-description-text"> 
-                        Hi, my name is <span style="color:greenyellow">Ryan Lim</span>. 
-                        A graduate from the course of BS-IS also known as Bachelor of Science Major in Information Systems in De La Salle-College of Saint Benilde. 
+                        Hi, my name is Ryan Lim. A graduate from the course of BS-IS also known as Bachelor of Science Major in Information Systems in De La Salle College of St. Benilde. 
                     </p>
                     <br>
                     <p class="container-description-text"> 
-                       I've had experience coding in the following: 
-                       <span style="color: greenyellow">C#, Java</span>. As well as one’s 
-                       for web development like <span style="color: greenyellow">HTML, CSS (Tailwind CSS), </span>and 
-                       <span style="color: greenyellow">JavaScript (Typescript, Vue.js)</span>. 
+                        Outside of that I’m someone who’s quite fond of using computers in this case laptops (sometimes desktops), a bit of programming, and playing video games.
                     </p>
                     <br>
                     <p class="container-description-text"> 
-                        I try to balance both productivity and gaming. 
+                        I try to balance both productivity and leisure. 
                         As it helps me not only be productive but also have fun from time to time.
                     </p>
                     <br>
                 </div>
             </article>
         </div>
-        <div class="container-description" style="text-align: right;">
+        <div class="container-description" style="text-align: left;">
             <article> 
-                <img class="img-right" src="/src/assets/images/MyProfile_images/computer_icon.png">
-                <h2 class="container-description-header">Interests</h2>
+                <img class="img-left" src="/src/assets/images/MyProfile_images/computer_icon.png">
+                <h2 class="container-description-header">Skills and Interests</h2>
                 <div class="text-wrapper">
                     <p class="container-description-text"> 
-                        I've had an interest in technology, most especially computers when I was younger. 
-                        How they are used for everyday activities and how they're capable of providing you both productivity and entertainment. 
+                        In terms of technology itself, I’ve always been amazed on how they are used for everyday activities and how they're capable of providing you both productivity and entertainment.
                     </p>
                     <br>
                     <p class="container-description-text"> 
-                        This is why my course was Information Systems. 
+                        This is why I’ve decided to try coding, as it shows me what intricacies are hidden from the user that allow the system to work in such ways fascinates me.
+                        Which eventually lead to my course choise which was Information Systems. 
                         With coding being done as well, it shows me what intricacies are hidden from the user that allow the system to work in such ways fascinates me. 
+                    </p>
+                    <br>
+                    <p class="container-description-text"> 
+                        Alright, here’s tech stacks I’ve had experience (mainly still on the fundamentals) in:
+                    </p>
+                    <br>
+                    <p class="container-description-text">
+                        <span style="color: greenyellow;">Front-end Development:</span>
+                        •	JavaScript
+                        •	Vue.js
+                        •	HTML
+                        •	CSS
+                        •	React
+                        •	Tailwind CSS
+                        <br>
+                        <br>
+                        <span style="color: greenyellow;">Back-end Development:</span>
+                        •	C#
+                        •	Java
+                        •	Node.js
+                        •	Microsoft SQL
+                        •	Supabase
+                        <br>
+                        <br>
+                        <span style="color: greenyellow;">Other recent tech stacks I’ve picked up on:</span>
+                        •	Python
+                        <br>
+                        <br>
+                        <span style="color: greenyellow;">Miscellaneous:</span>
+                        •   Microsoft Office
                     </p>
                 </div>
             </article>

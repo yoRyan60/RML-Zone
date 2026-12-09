@@ -54,6 +54,9 @@ export default {
                             <SplideSlide>
                                 <img src="/src/assets/images/Achievements_images/CiscoNetworkingAcademy_IntroductiontoCybersecurity_Certificate_LimRyan.png" alt="ciscocert1">
                             </SplideSlide>
+                            <SplideSlide>
+                                <img src="/src/assets/images/Achievements_images/CiscoNetworkingAcademy_EndpointSecurity_Certificate_LimRyan.png" alt="ciscocert1">
+                            </SplideSlide>
                         </SplideTrack>
                         <div class="splide__arrows">
                             <div class="splide_arrows_container">
