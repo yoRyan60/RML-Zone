@@ -61,7 +61,7 @@ export default {
                         <br>
                         <br>
                         <span style="color: greenyellow">Miscellaneous:</span>
-                        •	Icons by Freepik, Flaticons and Google Images. Some are mine created with the help of Aseprite.
+                        •	Icons by Freepik, Flaticons and Google Images. Some are created by me with the help of Aseprite.
                     </p>
                 </div>
             </article>
